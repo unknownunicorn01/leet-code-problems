@@ -15,4 +15,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/unknownunicorn01/leet-code-problems/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3884-first-matching-character-from-both-ends](https://github.com/unknownunicorn01/leet-code-problems/tree/master/3884-first-matching-character-from-both-ends) |
+## Math
+|  |
+| ------- |
+| [0507-perfect-number](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0507-perfect-number) |
 <!---LeetCode Topics End-->
