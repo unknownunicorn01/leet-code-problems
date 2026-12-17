@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0061-rotate-list](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0061-rotate-list) |
 | [0344-reverse-string](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0344-reverse-string) |
+| [0832-flipping-an-image](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0832-flipping-an-image) |
 | [3884-first-matching-character-from-both-ends](https://github.com/unknownunicorn01/leet-code-problems/tree/master/3884-first-matching-character-from-both-ends) |
 ## String
 |  |
@@ -30,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0268-missing-number) |
+| [0832-flipping-an-image](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0832-flipping-an-image) |
 ## Hash Table
 |  |
 | ------- |
@@ -44,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0268-missing-number](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0268-missing-number) |
 | [0371-sum-of-two-integers](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0371-sum-of-two-integers) |
+| [0832-flipping-an-image](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0832-flipping-an-image) |
 ## Sorting
 |  |
 | ------- |
@@ -52,8 +55,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0258-add-digits) |
+| [0832-flipping-an-image](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0832-flipping-an-image) |
 ## Number Theory
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0258-add-digits) |
+## Matrix
+|  |
+| ------- |
+| [0832-flipping-an-image](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0832-flipping-an-image) |
 <!---LeetCode Topics End-->
