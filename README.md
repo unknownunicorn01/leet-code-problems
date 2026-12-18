@@ -10,12 +10,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0061-rotate-list](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0061-rotate-list) |
 | [0344-reverse-string](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0344-reverse-string) |
+| [0345-reverse-vowels-of-a-string](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0345-reverse-vowels-of-a-string) |
 | [0832-flipping-an-image](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0832-flipping-an-image) |
 | [3884-first-matching-character-from-both-ends](https://github.com/unknownunicorn01/leet-code-problems/tree/master/3884-first-matching-character-from-both-ends) |
 ## String
 |  |
 | ------- |
 | [0344-reverse-string](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0344-reverse-string) |
+| [0345-reverse-vowels-of-a-string](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0345-reverse-vowels-of-a-string) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/unknownunicorn01/leet-code-problems/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3884-first-matching-character-from-both-ends](https://github.com/unknownunicorn01/leet-code-problems/tree/master/3884-first-matching-character-from-both-ends) |
 ## Math
