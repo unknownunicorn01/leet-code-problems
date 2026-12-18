@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0344-reverse-string](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0345-reverse-vowels-of-a-string) |
+| [0796-rotate-string](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0796-rotate-string) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/unknownunicorn01/leet-code-problems/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3884-first-matching-character-from-both-ends](https://github.com/unknownunicorn01/leet-code-problems/tree/master/3884-first-matching-character-from-both-ends) |
 ## Math
@@ -82,4 +83,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0543-diameter-of-binary-tree](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0543-diameter-of-binary-tree) |
+## String Matching
+|  |
+| ------- |
+| [0796-rotate-string](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0796-rotate-string) |
 <!---LeetCode Topics End-->
