@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0268-missing-number) |
+| [0561-array-partition](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0561-array-partition) |
 | [0832-flipping-an-image](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0832-flipping-an-image) |
 | [1528-shuffle-string](https://github.com/unknownunicorn01/leet-code-problems/tree/master/1528-shuffle-string) |
 ## Hash Table
@@ -59,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0268-missing-number) |
+| [0561-array-partition](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0561-array-partition) |
 ## Simulation
 |  |
 | ------- |
@@ -92,4 +94,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0796-rotate-string](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0796-rotate-string) |
+## Greedy
+|  |
+| ------- |
+| [0561-array-partition](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0561-array-partition) |
+## Counting Sort
+|  |
+| ------- |
+| [0561-array-partition](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0561-array-partition) |
 <!---LeetCode Topics End-->
