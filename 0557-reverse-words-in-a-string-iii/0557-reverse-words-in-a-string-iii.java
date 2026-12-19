@@ -1,15 +1,15 @@
 class Solution {
     public String reverseIt(String s){
-        char[] ch = new char[s.length()];
+        char[] ch = s.toCharArray();
         int i=0;
         int j=s.length() -1;
         while(i < j){
-            ch[j] = s.charAt(i);
-            ch[i] = s.charAt(j);
+            char temp = ch[i];
+            ch[i] = ch[j];
+            ch[j] = temp;
             i++;
             j--;
         }
-        if(i == j && s.length()%2 == 1) ch[i] = s.charAt(i);
         return new String(ch);
     }
     public String reverseWords(String s) {
