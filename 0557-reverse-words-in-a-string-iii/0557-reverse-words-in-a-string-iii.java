@@ -1,21 +1,25 @@
 class Solution {
     public String reverseWords(String s) {
-        if(s.length() == 0) return "";
-        char[] ch = s.toCharArray();
+        char[] strArr = s.toCharArray();
         int start = 0;
-        for(int i=0;i<s.length();i++){
-            if(i == s.length()-1 || ch[i+1] == ' '){
-                int end = i;
-                while(start < end){
-                    char temp = ch[start];
-                    ch[start] = ch[end];
-                    ch[end] = temp;
-                    start++;
-                    end--;
-                }
-                start = i+2;
-            }
+        int spaceIndex = s.indexOf(" ", start);
+        while(spaceIndex != -1) {
+            swap(strArr, start, spaceIndex - 1);
+            start = spaceIndex + 1;
+            spaceIndex = s.indexOf(" ", start);
         }
-        return new String(ch);
+        swap(strArr, start, strArr.length-1);
+
+        return new String(strArr);
+    }
+
+    private void swap(char[] strArr, int start, int end) {
+        while (start < end) {
+                char temp = strArr[start];
+                strArr[start] = strArr[end];
+                strArr[end] = temp;
+                start++;
+                end--;
+            }
     }
 }
