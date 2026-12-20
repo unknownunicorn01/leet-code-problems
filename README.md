@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0268-missing-number](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0268-missing-number) |
 | [0561-array-partition](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0561-array-partition) |
+| [0566-reshape-the-matrix](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0566-reshape-the-matrix) |
 | [0832-flipping-an-image](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0832-flipping-an-image) |
 | [1528-shuffle-string](https://github.com/unknownunicorn01/leet-code-problems/tree/master/1528-shuffle-string) |
 ## Hash Table
@@ -65,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0258-add-digits) |
+| [0566-reshape-the-matrix](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0566-reshape-the-matrix) |
 | [0832-flipping-an-image](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0832-flipping-an-image) |
 ## Number Theory
 |  |
@@ -73,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0566-reshape-the-matrix](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0566-reshape-the-matrix) |
 | [0832-flipping-an-image](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0832-flipping-an-image) |
 ## Tree
 |  |
