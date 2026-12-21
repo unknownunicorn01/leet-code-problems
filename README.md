@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0566-reshape-the-matrix](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0566-reshape-the-matrix) |
 | [0832-flipping-an-image](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0832-flipping-an-image) |
 | [1528-shuffle-string](https://github.com/unknownunicorn01/leet-code-problems/tree/master/1528-shuffle-string) |
+| [1550-three-consecutive-odds](https://github.com/unknownunicorn01/leet-code-problems/tree/master/1550-three-consecutive-odds) |
 ## Hash Table
 |  |
 | ------- |
