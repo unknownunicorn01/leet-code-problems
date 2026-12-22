@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0371-sum-of-two-integers](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0371-sum-of-two-integers) |
 | [0507-perfect-number](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0507-perfect-number) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/unknownunicorn01/leet-code-problems/tree/master/1523-count-odd-numbers-in-an-interval-range) |
+| [1551-minimum-operations-to-make-array-equal](https://github.com/unknownunicorn01/leet-code-problems/tree/master/1551-minimum-operations-to-make-array-equal) |
 ## Array
 |  |
 | ------- |
