@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0507-perfect-number](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0507-perfect-number) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/unknownunicorn01/leet-code-problems/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [1551-minimum-operations-to-make-array-equal](https://github.com/unknownunicorn01/leet-code-problems/tree/master/1551-minimum-operations-to-make-array-equal) |
+| [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/unknownunicorn01/leet-code-problems/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 ## Array
 |  |
 | ------- |
@@ -45,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0832-flipping-an-image](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0832-flipping-an-image) |
 | [1528-shuffle-string](https://github.com/unknownunicorn01/leet-code-problems/tree/master/1528-shuffle-string) |
 | [1550-three-consecutive-odds](https://github.com/unknownunicorn01/leet-code-problems/tree/master/1550-three-consecutive-odds) |
+| [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/unknownunicorn01/leet-code-problems/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 ## Hash Table
 |  |
 | ------- |
