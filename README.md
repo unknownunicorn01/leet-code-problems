@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0258-add-digits](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0319-bulb-switcher) |
 | [0367-valid-perfect-square](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0367-valid-perfect-square) |
 | [0371-sum-of-two-integers](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0371-sum-of-two-integers) |
 | [0507-perfect-number](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0507-perfect-number) |
@@ -110,4 +111,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0561-array-partition](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0561-array-partition) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
