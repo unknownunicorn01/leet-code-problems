@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0367-valid-perfect-square](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0367-valid-perfect-square) |
 | [0371-sum-of-two-integers](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0371-sum-of-two-integers) |
 | [0507-perfect-number](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0507-perfect-number) |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/unknownunicorn01/leet-code-problems/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1486-xor-operation-in-an-array](https://github.com/unknownunicorn01/leet-code-problems/tree/master/1486-xor-operation-in-an-array) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/unknownunicorn01/leet-code-problems/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [1551-minimum-operations-to-make-array-equal](https://github.com/unknownunicorn01/leet-code-problems/tree/master/1551-minimum-operations-to-make-array-equal) |
@@ -64,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0268-missing-number) |
 | [0371-sum-of-two-integers](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0371-sum-of-two-integers) |
 | [0832-flipping-an-image](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0832-flipping-an-image) |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/unknownunicorn01/leet-code-problems/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1486-xor-operation-in-an-array](https://github.com/unknownunicorn01/leet-code-problems/tree/master/1486-xor-operation-in-an-array) |
 ## Sorting
 |  |
