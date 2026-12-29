@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1528-shuffle-string](https://github.com/unknownunicorn01/leet-code-problems/tree/master/1528-shuffle-string) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/unknownunicorn01/leet-code-problems/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3884-first-matching-character-from-both-ends](https://github.com/unknownunicorn01/leet-code-problems/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/unknownunicorn01/leet-code-problems/tree/master/3894-traffic-signal-color) |
 ## Math
 |  |
 | ------- |
@@ -41,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/unknownunicorn01/leet-code-problems/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [1551-minimum-operations-to-make-array-equal](https://github.com/unknownunicorn01/leet-code-problems/tree/master/1551-minimum-operations-to-make-array-equal) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/unknownunicorn01/leet-code-problems/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
+| [3894-traffic-signal-color](https://github.com/unknownunicorn01/leet-code-problems/tree/master/3894-traffic-signal-color) |
 ## Array
 |  |
 | ------- |
@@ -83,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0258-add-digits](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0258-add-digits) |
 | [0566-reshape-the-matrix](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0566-reshape-the-matrix) |
 | [0832-flipping-an-image](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0832-flipping-an-image) |
+| [3894-traffic-signal-color](https://github.com/unknownunicorn01/leet-code-problems/tree/master/3894-traffic-signal-color) |
 ## Number Theory
 |  |
 | ------- |
