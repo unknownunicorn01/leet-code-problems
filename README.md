@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1551-minimum-operations-to-make-array-equal](https://github.com/unknownunicorn01/leet-code-problems/tree/master/1551-minimum-operations-to-make-array-equal) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/unknownunicorn01/leet-code-problems/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3894-traffic-signal-color](https://github.com/unknownunicorn01/leet-code-problems/tree/master/3894-traffic-signal-color) |
+| [3945-digit-frequency-score](https://github.com/unknownunicorn01/leet-code-problems/tree/master/3945-digit-frequency-score) |
 ## Array
 |  |
 | ------- |
@@ -59,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0268-missing-number](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0268-missing-number) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/unknownunicorn01/leet-code-problems/tree/master/1346-check-if-n-and-its-double-exist) |
+| [3945-digit-frequency-score](https://github.com/unknownunicorn01/leet-code-problems/tree/master/3945-digit-frequency-score) |
 ## Binary Search
 |  |
 | ------- |
