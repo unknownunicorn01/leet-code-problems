@@ -1,19 +1,15 @@
 class Solution {
     public int digitFrequencyScore(int n) {
-        HashMap<Integer,Integer> map = new HashMap<>();
-        while(n > 0){
-            int num = n%10;
-            if(map.containsKey(num)){
-                map.put(num,map.get(num)+1);
-            }
-            else{
-                map.put(num,1);
-            }
-            n /= 10;
+        int score[] = new int[10];
+        int temp = n;
+        while(temp != 0){
+            int d = temp%10;
+            score[d]++;
+            temp /= 10;
         }
         int result = 0;
-        for(int key : map.keySet()){
-            result += key*map.get(key);
+        for(int i=0;i<10;i++){
+            result += i*score[i];
         }
         return result;
     }
