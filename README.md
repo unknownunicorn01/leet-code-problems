@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0344-reverse-string](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0345-reverse-vowels-of-a-string) |
+| [0504-base-7](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0504-base-7) |
 | [0520-detect-capital](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0520-detect-capital) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0796-rotate-string](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0796-rotate-string) |
@@ -36,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0319-bulb-switcher](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0319-bulb-switcher) |
 | [0367-valid-perfect-square](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0367-valid-perfect-square) |
 | [0371-sum-of-two-integers](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0371-sum-of-two-integers) |
+| [0504-base-7](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0504-base-7) |
 | [0507-perfect-number](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0507-perfect-number) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/unknownunicorn01/leet-code-problems/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1486-xor-operation-in-an-array](https://github.com/unknownunicorn01/leet-code-problems/tree/master/1486-xor-operation-in-an-array) |
