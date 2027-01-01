@@ -1,20 +1,10 @@
 class Solution {
     public int arraySign(int[] nums) {
         int neg = 0;
-        int n = nums.length;
-        for(int i=0;i<n;i++){
-            if(nums[i] == 0){
-                return 0;
-            }
-            else if(nums[i] < 0){
-                neg++;
-            }
+        for(int i : nums){
+            if(i == 0) return 0;
+            else if(i < 0) neg++;
         }
-        if(neg%2 == 0){ 
-            return 1;
-        }
-        else{
-            return -1;
-        }
+        return (neg%2 == 1) ? -1 : 1;
     }
 }
