@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1486-xor-operation-in-an-array](https://github.com/unknownunicorn01/leet-code-problems/tree/master/1486-xor-operation-in-an-array) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/unknownunicorn01/leet-code-problems/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [1551-minimum-operations-to-make-array-equal](https://github.com/unknownunicorn01/leet-code-problems/tree/master/1551-minimum-operations-to-make-array-equal) |
+| [1822-sign-of-the-product-of-an-array](https://github.com/unknownunicorn01/leet-code-problems/tree/master/1822-sign-of-the-product-of-an-array) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/unknownunicorn01/leet-code-problems/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3894-traffic-signal-color](https://github.com/unknownunicorn01/leet-code-problems/tree/master/3894-traffic-signal-color) |
 | [3945-digit-frequency-score](https://github.com/unknownunicorn01/leet-code-problems/tree/master/3945-digit-frequency-score) |
@@ -56,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1346-check-if-n-and-its-double-exist](https://github.com/unknownunicorn01/leet-code-problems/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1528-shuffle-string](https://github.com/unknownunicorn01/leet-code-problems/tree/master/1528-shuffle-string) |
 | [1550-three-consecutive-odds](https://github.com/unknownunicorn01/leet-code-problems/tree/master/1550-three-consecutive-odds) |
+| [1822-sign-of-the-product-of-an-array](https://github.com/unknownunicorn01/leet-code-problems/tree/master/1822-sign-of-the-product-of-an-array) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/unknownunicorn01/leet-code-problems/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 ## Hash Table
 |  |
