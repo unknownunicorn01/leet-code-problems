@@ -10,11 +10,11 @@ class Solution {
                 neg++;
             }
         }
-        if(neg%2 == 1){ 
-            return -1;
+        if(neg%2 == 0){ 
+            return 1;
         }
         else{
-            return 1;
+            return -1;
         }
     }
 }
