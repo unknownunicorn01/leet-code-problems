@@ -1,20 +1,21 @@
 class Solution {
-    public Boolean isThere(String s){
+    public Boolean isThere(String word){
+        String s = word.toLowerCase();
         int len = s.length();
         int i = 0;
-        String str = "qwertyuiopQWERTYUIOP";
+        String str = "qwertyuiop";
         while(i != len && str.contains(s.substring(i,i+1))){
             i++;
         }
         if(i == s.length()) return true;
         if(i != 0) return false;
-        str = "asdfghjklASDFGHJKL";
+        str = "asdfghjkl";
         while(i != len && str.contains(s.substring(i,i+1))){
             i++;
         }
         if(i == s.length()) return true;
         if(i != 0) return false;
-        str = "zxcvbnmZXCVBNM";
+        str = "zxcvbnm";
         while(i != len && str.contains(s.substring(i,i+1))){
             i++;
         }
