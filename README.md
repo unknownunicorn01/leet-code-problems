@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0344-reverse-string](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0345-reverse-vowels-of-a-string) |
+| [0500-keyboard-row](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0500-keyboard-row) |
 | [0504-base-7](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0504-base-7) |
 | [0520-detect-capital](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0520-detect-capital) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0557-reverse-words-in-a-string-iii) |
@@ -52,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0268-missing-number) |
+| [0500-keyboard-row](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0500-keyboard-row) |
 | [0561-array-partition](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0561-array-partition) |
 | [0566-reshape-the-matrix](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0566-reshape-the-matrix) |
 | [0832-flipping-an-image](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0832-flipping-an-image) |
@@ -64,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0268-missing-number) |
+| [0500-keyboard-row](https://github.com/unknownunicorn01/leet-code-problems/tree/master/0500-keyboard-row) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/unknownunicorn01/leet-code-problems/tree/master/1346-check-if-n-and-its-double-exist) |
 | [3945-digit-frequency-score](https://github.com/unknownunicorn01/leet-code-problems/tree/master/3945-digit-frequency-score) |
 ## Binary Search
